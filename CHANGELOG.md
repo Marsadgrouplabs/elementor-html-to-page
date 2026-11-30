@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.1.1
+
+- Added a `LICENSE` file, in the repository and inside the skill folder so it travels with the zip. All rights reserved by Marsad Labs.
+
 ## v1.1.0
 
 - Heavy pages (big CSS, scroll animations or 400+ elements): the skill now offers to build on a local copy of the site first, when the companion `elementor-local-first` skill is installed. Light pages stay online with no question.
